@@ -1,0 +1,15 @@
+TIKTOK PHÁT NỀN — 1.0.0
+
+Tiện ích cho Microsoft Edge. Giữ clip đang phát khi bạn chuyển cửa sổ.
+Bạn vẫn có thể bấm Pause để dừng clip. Tiện ích chỉ chạy trên tiktok.com
+và www.tiktok.com, không gửi dữ liệu đi.
+
+1. Giải nén tệp ZIP vào thư mục bạn muốn giữ lâu dài.
+2. Mở Microsoft Edge ở hồ sơ đang dùng cho app TikTok. Với bản Store
+   đã kiểm tra, đó là hồ sơ mặc định. Mở edge://extensions.
+3. Bật Developer mode, bấm Load unpacked rồi chọn thư mục
+   TikTok-Phat-Nen chứa manifest.json.
+4. Đóng và mở lại TikTok từ Start. Mở clip có tiếng, sau đó bấm Alt+Tab
+   để chuyển cửa sổ và thử phát nền.
+
+Bạn có thể tắt hoặc gỡ tiện ích trong edge://extensions rồi mở lại TikTok.

@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "TikTok Phát Nền",
+  "version": "1.0.0",
+  "description": "Giữ clip TikTok đang phát khi bạn chuyển sang cửa sổ khác.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.tiktok.com/*", "https://tiktok.com/*"],
+      "js": ["background-playback.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
